@@ -12,6 +12,20 @@
     "poster": "2026-10-24.jpg"
   },
   {
+    "date": "2026-10-21",
+    "time": "21:00",
+    "title": "Concerto d'organo",
+    "place": "Insigne Chiesa Collegiata dei SS. Gervasio e Protasio — Domodossola",
+    "people": [
+      "Livio Vanoni: organo"
+    ],
+    "desc": "Musiche di J. S. Bach, J. Brahms e C. Franck",
+    "poster": "2026-10-21.jpg",
+    "photos": [
+      "2026-10-21-1.jpg"
+    ]
+  },
+  {
     "type": "liturgy",
     "date": "2026-09-20",
     "time": "10:00",
