@@ -20,6 +20,16 @@
     "program": "2026-12-12.pdf"
   },
   {
+    "type": "liturgy",
+    "date": "2026-12-08",
+    "time": "11:30",
+    "formations": [
+      "convivio"
+    ],
+    "title": "Santa Messa per gli ex-allievi",
+    "place": "Collegio Rosmini «maschile» — Cappella della Madonna Immacolata, Domodossola (VB)"
+  },
+  {
     "date": "2026-12-07",
     "time": "21:00",
     "formations": [
