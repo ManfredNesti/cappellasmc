@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-12",
+    "time": "18:00",
+    "formations": [
+      "corale",
+      "convivio",
+      "camerata"
+    ],
+    "title": "Concerto per l'Avvento",
+    "place": "Santuario della Madonna della Neve — Domodossola",
+    "people": [
+      "Manfred Nesti: direttore",
+      "Federica Napoletani: soprano",
+      "Damiano Colombo: tenore",
+      "Gian Luca Rovelli: organo"
+    ],
+    "desc": "H. F. Müller, Weihnachts-Oratorium op. 5 — versione italiana per soli, cori, orchestra e organo",
+    "poster": "2026-12-12.jpg",
+    "program": "2026-12-12.pdf"
+  },
+  {
+    "date": "2026-12-07",
+    "time": "21:00",
+    "formations": [
+      "corale"
+    ],
+    "guests": [
+      "Orchestra e Coro del Liceo Gobetti di Omegna",
+      "Ensemble Pecelli"
+    ],
+    "title": "Vivaldi: Gloria",
+    "place": "Insigne Chiesa Collegiata dei SS. Gervasio e Protasio — Domodossola",
+    "people": [
+      "Andrea Pecelli: direttore"
+    ],
+    "desc": "A. Vivaldi, Gloria",
+    "poster": "2026-12-07.jpg"
+  },
+  {
     "type": "liturgy",
     "date": "2026-10-24",
     "time": "19:30",
