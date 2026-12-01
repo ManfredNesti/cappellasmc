@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-14",
+    "time": "21:00",
+    "formations": [
+      "corale"
+    ],
+    "guests": [
+      "Polimnia Arts Company"
+    ],
+    "title": "Sulla Via Francigena — Concerto sinfonico",
+    "place": "Basilica di Sant'Andrea — Vercelli",
+    "people": [
+      "Ivan De Fabiani: tenore",
+      "Supreeth Fasano: presentatore",
+      "Lorenzo Battagion: direttore"
+    ],
+    "desc": "Musiche di G. Rossini, C. A. Pizzini, P. Mascagni, O. Respighi, G. Verdi e A. Boito. Ingresso libero a offerta, a favore degli anziani in difficoltà del Comune di Vercelli",
+    "poster": "2026-12-14.jpg"
+  },
+  {
     "date": "2026-12-12",
     "time": "18:00",
     "formations": [
