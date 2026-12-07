@@ -321,6 +321,13 @@ h3 { font-size: 1.4rem; }
 .person__bio p { margin: 0; }
 .person__bio p + p { margin-top: .6rem; }
 .person__contact { font-size: .88rem; margin-top: .3rem; }
+/* Desktop: foto piccola a sinistra, testo a destra (su mobile resta sopra) */
+@media (min-width: 721px) {
+  .person { flex-direction: row; align-items: flex-start; }
+  .person .media { flex: 0 0 170px; margin: var(--sp-3) 0 var(--sp-3) var(--sp-3); border-radius: var(--radius-lg); }
+  .person .media img { object-position: center 25%; }
+  .person__body { padding: var(--sp-3); flex: 1; min-width: 0; }
+}
 
 /* dettaglio a piena larghezza per bio lunghe */
 .page-hero { background: var(--c-bg-alt); border-bottom: 1px solid var(--c-border); padding: var(--sp-6) 0 var(--sp-5); }
