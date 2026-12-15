@@ -207,6 +207,18 @@
     "program": "2026-12-12.pdf"
   },
   {
+    "type": "rehearsal",
+    "private": true,
+    "date": "2026-12-12",
+    "time": "14:30",
+    "formations": [
+      "corale",
+      "convivio"
+    ],
+    "title": "Prova concerto",
+    "place": "Santuario della Madonna della Neve — Domodossola"
+  },
+  {
     "type": "liturgy",
     "date": "2026-12-08",
     "time": "11:30",
@@ -233,6 +245,17 @@
     ],
     "desc": "A. Vivaldi, Gloria",
     "poster": "2026-12-07.jpg"
+  },
+  {
+    "type": "rehearsal",
+    "private": true,
+    "date": "2026-12-07",
+    "time": "19:00",
+    "formations": [
+      "corale"
+    ],
+    "title": "Prova concerto",
+    "place": "Cappella del Collegio Rosmini — Domodossola"
   },
   {
     "type": "liturgy",
