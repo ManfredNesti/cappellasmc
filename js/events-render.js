@@ -52,6 +52,11 @@
         '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 6.5C10.3 5.4 7.6 4.9 5 5v12.5c2.6-.1 5.3.4 7 1.5 1.7-1.1 4.4-1.6 7-1.5V5c-2.6-.1-5.3.4-7 1.5z"/><path d="M12 6.5v12"/></svg>' +
         '<span>Programma</span></a>';
     }
+    if (e.youtube) {
+      media += '<a class="event__doc" href="' + e.youtube + '" target="_blank" rel="noopener">' +
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z" fill="currentColor" stroke="none"/></svg>' +
+        '<span>Ascolta</span></a>';
+    }
     if (media) media = '<div class="event__media">' + media + '</div>';
 
     // --- Photos: thumbnail row below the text ---
