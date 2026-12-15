@@ -114,9 +114,10 @@
       "corale"
     ],
     "title": "Concerto di Natale",
-    "place": "Torino",
+    "place": "Torino (luogo da definire)",
     "note": "Partenza in pullman da Domodossola verso le 16",
-    "program": "natale-2026"
+    "program": "natale-2026",
+    "time": "21:00"
   },
   {
     "private": true,
