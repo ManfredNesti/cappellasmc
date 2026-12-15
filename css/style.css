@@ -167,8 +167,8 @@ h3 { font-size: 1.4rem; }
 .btn:active { transform: translateY(1px); }
 .btn--ghost { background: transparent; color: var(--c-wine) !important; border-color: var(--c-outline); }
 .btn--ghost:hover { background: var(--c-surface); border-color: var(--c-gold); color: var(--c-wine-deep) !important; }
-.btn--gold { background: var(--c-gold); border-color: var(--c-gold); color: #3a2708 !important; }
-.btn--gold:hover { background: var(--c-gold-soft); border-color: var(--c-gold-soft); color: #3a2708 !important; }
+.btn--gold { background: #d8ab56; border-color: #d8ab56; color: #2e1f06 !important; }
+.btn--gold:hover { background: #e6c271; border-color: #e6c271; color: #2e1f06 !important; }
 .btn-row { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
 
 /* Media (immagine con segnaposto elegante quando la foto manca) */
