@@ -13,6 +13,56 @@
   function pad2(n) { n = String(n); return n.length < 2 ? "0" + n : n; }
   function esc(s) { return s; }
 
+  // ---- "Aggiungi al calendario": Google Calendar link + .ics file (Apple, Outlook) ----
+  // Event times are Italian local time; convert to UTC with the EU DST rule
+  // (summer time from the last Sunday of March to the last Sunday of October, 01:00 UTC).
+  function lastSunday(y, m) { var d = new Date(Date.UTC(y, m + 1, 0)); d.setUTCDate(d.getUTCDate() - d.getUTCDay()); return d; }
+  function romeToUtc(y, m, d, hh, mm) {
+    var t = Date.UTC(y, m, d, hh - 1, mm);              // assume CET (UTC+1)
+    var dstStart = lastSunday(y, 2).getTime() + 3600e3, dstEnd = lastSunday(y, 9).getTime() + 3600e3;
+    if (t >= dstStart && t < dstEnd) t -= 3600e3;       // CEST (UTC+2)
+    return new Date(t);
+  }
+  function stamp(dt) { return dt.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, ""); }
+  function ymd(dt) { return dt.getUTCFullYear() + pad2(dt.getUTCMonth() + 1) + pad2(dt.getUTCDate()); }
+  function plain(s) { var el = document.createElement("div"); el.innerHTML = s || ""; return (el.textContent || "").trim(); }
+  function icsEsc(s) { return String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
+
+  function calendarLinks(e) {
+    var p = e.date.split("-"), y = +p[0], m = +p[1] - 1, d = +p[2];
+    var title = e.title, place = plain(e.place);
+    var names = (e.formations || []).map(function (k) { return FORMATIONS[k] ? FORMATIONS[k].full : k; }).concat(e.guests || []);
+    var details = [plain(e.desc), names.join(", "), "Cappella Musicale del Sacro Monte Calvario — https://cappellasmc.it"].filter(Boolean).join("\n");
+    var start, end, allDay = !/^\d{1,2}:\d{2}$/.test(e.time || "");
+    if (!allDay) {
+      var hm = e.time.split(":"), hh = +hm[0], mm = +hm[1];
+      start = romeToUtc(y, m, d, hh, mm);                // 24:00 rolls over to the next day
+      end = new Date(start.getTime() + 90 * 60e3);       // assume 1h30
+    } else {
+      start = new Date(Date.UTC(y, m, d)); end = new Date(Date.UTC(y, m, d + 1));
+    }
+    var gDates = allDay ? ymd(start) + "/" + ymd(end) : stamp(start) + "/" + stamp(end);
+    var google = "https://calendar.google.com/calendar/render?action=TEMPLATE" +
+      "&text=" + encodeURIComponent(title) + "&dates=" + gDates +
+      "&details=" + encodeURIComponent(details) + "&location=" + encodeURIComponent(place) + "&ctz=Europe/Rome";
+    var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//cappellasmc.it//Eventi//IT", "CALSCALE:GREGORIAN", "BEGIN:VEVENT",
+      "UID:" + e.date + "-" + (e.time || "").replace(":", "") + "-" + title.replace(/[^A-Za-z0-9]+/g, "").slice(0, 24) + "@cappellasmc.it",
+      "DTSTAMP:" + stamp(new Date()),
+      allDay ? "DTSTART;VALUE=DATE:" + ymd(start) : "DTSTART:" + stamp(start),
+      allDay ? "DTEND;VALUE=DATE:" + ymd(end) : "DTEND:" + stamp(end),
+      "SUMMARY:" + icsEsc(title), "LOCATION:" + icsEsc(place), "DESCRIPTION:" + icsEsc(details),
+      "URL:https://cappellasmc.it/" + (e.type === "liturgy" ? "liturgia" : "concerti"),
+      "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+    var file = "data:text/calendar;charset=utf-8," + encodeURIComponent(ics);
+    var fname = e.date + "-" + title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) + ".ics";
+    var icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>';
+    return '<details class="event__cal"><summary class="event__doc">' + icon + '<span>Aggiungi al calendario</span></summary>' +
+      '<div class="event__cal-menu">' +
+      '<a href="' + file + '" download="' + fname + '">iPhone / Apple · Outlook</a>' +
+      '<a href="' + google + '" target="_blank" rel="noopener">Google Calendar</a>' +
+      '</div></details>';
+  }
+
   function card(e) {
     var d = e._d;
     var isLit = e.type === "liturgy";
@@ -52,6 +102,8 @@
         '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 6.5C10.3 5.4 7.6 4.9 5 5v12.5c2.6-.1 5.3.4 7 1.5 1.7-1.1 4.4-1.6 7-1.5V5c-2.6-.1-5.3.4-7 1.5z"/><path d="M12 6.5v12"/></svg>' +
         '<span>Programma</span></a>';
     }
+    var today0 = new Date(); today0.setHours(0, 0, 0, 0);
+    if (e._d >= today0) media += calendarLinks(e);
     if (e.youtube) {
       media += '<a class="event__doc" href="' + e.youtube + '" target="_blank" rel="noopener">' +
         '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z" fill="currentColor" stroke="none"/></svg>' +
@@ -117,8 +169,8 @@
     var today = new Date(); today.setHours(0, 0, 0, 0);
     var cutoff = new Date(today); cutoff.setFullYear(cutoff.getFullYear() - ARCHIVE_YEARS);
     evs = evs.filter(function (e) { return e._d >= cutoff; }); // drop events older than ARCHIVE_YEARS
-    var asc = function (a, b) { return a._d - b._d; };
-    var desc = function (a, b) { return b._d - a._d; };
+    var asc = function (a, b) { return a._d - b._d || (a.time || "").localeCompare(b.time || ""); };
+    var desc = function (a, b) { return b._d - a._d || (b.time || "").localeCompare(a.time || ""); };
     var isLit = function (e) { return e.type === "liturgy"; };
 
     var concerti = evs.filter(function (e) { return !isLit(e); });

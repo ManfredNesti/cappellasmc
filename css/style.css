@@ -393,3 +393,12 @@ h3 { font-size: 1.4rem; }
 /* Pulsante "ghost" sulla banda bordeaux: testo chiaro e bordo chiaro (altrimenti invisibile) */
 .cta-band .btn--ghost { color: #fdf6ea !important; border-color: rgba(253,246,234,.5); background: transparent; }
 .cta-band .btn--ghost:hover { background: rgba(253,246,234,.12); border-color: #fdf6ea; color: #fff !important; }
+
+/* "Aggiungi al calendario" sulle schede evento */
+.event__cal { position: relative; }
+.event__cal > summary { list-style: none; cursor: pointer; }
+.event__cal > summary::-webkit-details-marker { display: none; }
+.event__cal-menu { position: absolute; z-index: 20; top: calc(100% + 6px); left: 50%; transform: translateX(-50%); min-width: 14rem; background: var(--c-surface); border: 1px solid var(--c-border); border-radius: 12px; box-shadow: var(--shadow-sm); padding: .35rem; display: flex; flex-direction: column; }
+.event__cal-menu a { display: block; padding: .55rem .8rem; border-radius: 8px; font-size: .88rem; font-weight: 600; color: var(--c-wine); text-decoration: none; white-space: nowrap; }
+.event__cal-menu a:hover { background: var(--c-bg-alt); }
+@media (max-width: 720px) { .event__cal-menu { left: 0; transform: none; } }
