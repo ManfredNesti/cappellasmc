@@ -110,7 +110,8 @@
   var ARCHIVE_STEP = 5;
 
   function render(rawEvents) {
-    var evs = (rawEvents || []).filter(function (e) { return e && e.date && e.title; });
+    // "private": true and rehearsals are for the choir area only (coristi.html), never on public pages.
+    var evs = (rawEvents || []).filter(function (e) { return e && e.date && e.title && !e.private && e.type !== "rehearsal"; });
     evs.forEach(function (e) { e._d = new Date(e.date + "T00:00:00"); });
 
     var today = new Date(); today.setHours(0, 0, 0, 0);
