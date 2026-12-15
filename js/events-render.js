@@ -199,6 +199,14 @@
     box.innerHTML = '<button type="button" class="lightbox__close" aria-label="Chiudi">&times;</button><img alt="Immagine ingrandita">';
     document.body.appendChild(box);
     var boxImg = box.querySelector("img");
+    // Size from the aspect ratio, not the intrinsic size: Safari shrinks JPEGs saved at 150/300 dpi.
+    function fitBox() {
+      if (!boxImg.naturalWidth) return;
+      var r = boxImg.naturalWidth / boxImg.naturalHeight;
+      boxImg.style.width = Math.round(Math.min(window.innerWidth * 0.92, window.innerHeight * 0.9 * r, 1100)) + "px";
+    }
+    boxImg.addEventListener("load", fitBox);
+    window.addEventListener("resize", fitBox);
     function closeBox() { box.removeAttribute("data-open"); boxImg.removeAttribute("src"); }
     document.addEventListener("click", function (ev) {
       var btn = ev.target.closest ? ev.target.closest(".event__poster") : null;

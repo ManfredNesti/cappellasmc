@@ -247,7 +247,7 @@ h3 { font-size: 1.4rem; }
 /* Lightbox locandine */
 .lightbox { position: fixed; inset: 0; z-index: 300; display: none; align-items: center; justify-content: center; padding: var(--sp-3); background: rgba(20,8,10,.86); backdrop-filter: blur(4px); }
 .lightbox[data-open="true"] { display: flex; }
-.lightbox img { max-width: min(92vw, 700px); max-height: 90vh; border-radius: 10px; box-shadow: 0 24px 70px rgba(0,0,0,.55); }
+.lightbox img { height: auto; max-width: 92vw; max-height: 90vh; border-radius: 10px; box-shadow: 0 24px 70px rgba(0,0,0,.55); }
 .lightbox__close { position: absolute; top: var(--sp-3); right: var(--sp-3); width: 46px; height: 46px; border-radius: 50%; border: 0; background: rgba(255,255,255,.16); color: #fff; font-size: 1.6rem; line-height: 1; cursor: pointer; }
 .lightbox__close:hover { background: rgba(255,255,255,.3); }
 
