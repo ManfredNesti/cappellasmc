@@ -372,8 +372,8 @@ h3 { font-size: 1.4rem; }
 
 /* ============ CANTA CON NOI ============ */
 /* Voce di menu evidenziata (pillola oro) */
-.nav__links a.nav__cta { background: var(--c-gold); color: #3a2708 !important; padding: .45rem .95rem; border-radius: 999px; font-weight: 600; }
-.nav__links a.nav__cta:hover { background: var(--c-gold-soft); color: #3a2708 !important; }
+.nav__links a.nav__cta { background: var(--c-wine); color: #fff !important; padding: .45rem 1rem; border-radius: 999px; font-weight: 600; }
+.nav__links a.nav__cta:hover { background: var(--c-wine-deep); color: #fff !important; }
 .nav__links a.nav__cta::after { display: none !important; }
 
 /* Banda CTA (home, sezione contatti) */
