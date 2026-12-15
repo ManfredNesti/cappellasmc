@@ -58,8 +58,8 @@
     var icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>';
     return '<details class="event__cal"><summary class="event__doc">' + icon + '<span>Aggiungi al calendario</span></summary>' +
       '<div class="event__cal-menu">' +
-      '<a href="' + file + '" download="' + fname + '">iPhone / Apple · Outlook</a>' +
-      '<a href="' + google + '" target="_blank" rel="noopener">Google Calendar</a>' +
+      '<a class="js-cal-ics" href="' + file + '" download="' + fname + '">iPhone / Apple · Outlook</a>' +
+      '<a class="js-cal-google" href="' + google + '" target="_blank" rel="noopener">Google Calendar</a>' +
       '</div></details>';
   }
 
@@ -219,6 +219,19 @@
       if (row && grid.querySelectorAll(".event[hidden]").length === 0) row.remove();
     });
   }
+
+  // "Aggiungi al calendario": Apple devices get the .ics straight away, Android gets
+  // Google Calendar; only other desktops (Windows/Linux) see the two-option menu.
+  var UA = navigator.userAgent || "";
+  var IS_APPLE = /iPhone|iPad|iPod|Macintosh/.test(UA);
+  var IS_ANDROID = /Android/.test(UA);
+  document.addEventListener("click", function (ev) {
+    var sum = ev.target.closest ? ev.target.closest(".event__cal > summary") : null;
+    if (!sum || (!IS_APPLE && !IS_ANDROID)) return;
+    ev.preventDefault();
+    var link = sum.parentNode.querySelector(IS_APPLE ? ".js-cal-ics" : ".js-cal-google");
+    if (link) link.click();
+  });
 
   fetch("content/events.json")
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
