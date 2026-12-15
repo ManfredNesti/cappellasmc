@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="preload" href="assets/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="css/style.css?v=20261216f" />
+  <link rel="stylesheet" href="css/style.css?v=20261216g" />
 
   <script type="application/ld+json">
   {
@@ -202,9 +202,16 @@
           <div class="prose" style="margin-top: var(--sp-3);">
             <p><strong>Resta aggiornato</strong><br />Iscriviti alla newsletter per ricevere in anteprima i prossimi concerti.</p>
           </div>
-          <div class="btn-row" style="margin-top: var(--sp-2);">
-            <a class="btn btn--ghost" href="mailto:info@cappellasmc.it?subject=Iscrizione%20newsletter&body=Vorrei%20iscrivermi%20alla%20newsletter%20per%20ricevere%20gli%20aggiornamenti%20sui%20vostri%20concerti.%0A%0ANome%20e%20cognome%3A%20">Iscriviti alla newsletter</a>
-          </div>
+          <form class="nl" id="newsletter" action="https://cappellasmc.us14.list-manage.com/subscribe/post?u=e1b7333650e9c61db737182b3&amp;id=3f84e534c5&amp;f_id=0032bfe5f0" method="post" target="_blank" novalidate>
+            <div class="nl__row">
+              <label class="nl__field"><span>Nome</span><input type="text" name="FNAME" autocomplete="given-name" /></label>
+              <label class="nl__field"><span>Email *</span><input type="email" name="EMAIL" autocomplete="email" required /></label>
+            </div>
+            <div aria-hidden="true" style="position:absolute;left:-5000px;"><input type="text" name="b_e1b7333650e9c61db737182b3_3f84e534c5" tabindex="-1" value="" /></div>
+            <button class="btn btn--ghost" type="submit">Iscriviti alla newsletter</button>
+            <p class="nl__msg" role="status" aria-live="polite"></p>
+            <p class="nl__note">Riceverai una mail per confermare l'iscrizione. Puoi cancellarti in qualsiasi momento dal link in fondo a ogni newsletter. <a href="privacy">Privacy</a></p>
+          </form>
           <div class="social social--ink" style="margin-top: var(--sp-4);">
             <a href="https://www.facebook.com/cappellasmc" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 22v-8h2.7l.4-3H13V9.1c0-.9.3-1.5 1.6-1.5H16V5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.8 1.4-3.8 3.9V11H7.5v3H10v8h3z"/></svg></a>
             <a href="https://www.instagram.com/cappellamusicalesmontecalvario/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" stroke="none"/></svg></a>
@@ -264,7 +271,7 @@
       </div>
     </div>
   </footer>
-  <script src="js/events-render.js?v=20261216f" defer></script>
-  <script src="js/main.js?v=20261216f" defer></script>
+  <script src="js/events-render.js?v=20261216g" defer></script>
+  <script src="js/main.js?v=20261216g" defer></script>
 </body>
 </html>
