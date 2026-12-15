@@ -2,8 +2,8 @@
   {
     "type": "liturgy",
     "private": true,
-    "date": "2027-12-24",
-    "time": "24:00",
+    "date": "2027-12-25",
+    "time": "00:00",
     "formations": [
       "corale"
     ],
@@ -140,8 +140,8 @@
   },
   {
     "type": "liturgy",
-    "date": "2026-12-24",
-    "time": "24:00",
+    "date": "2026-12-25",
+    "time": "00:00",
     "formations": [
       "corale"
     ],
