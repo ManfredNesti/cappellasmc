@@ -97,7 +97,7 @@
       media += '<button type="button" class="event__poster" data-full="assets/img/posters/' + e.poster + '" aria-label="Ingrandisci la locandina">' +
         '<img src="assets/img/posters/' + e.poster + '" alt="Locandina" loading="lazy" onerror="this.closest(\'.event__poster\').remove()"></button>';
     }
-    if (e.program) {
+    if (/\.pdf$/i.test(e.program || "")) {   // ids without .pdf link a choir-area programme card, not a file
       media += '<a class="event__doc" href="assets/programs/' + e.program + '" target="_blank" rel="noopener">' +
         '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 6.5C10.3 5.4 7.6 4.9 5 5v12.5c2.6-.1 5.3.4 7 1.5 1.7-1.1 4.4-1.6 7-1.5V5c-2.6-.1-5.3.4-7 1.5z"/><path d="M12 6.5v12"/></svg>' +
         '<span>Programma</span></a>';
