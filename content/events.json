@@ -40,7 +40,7 @@
     ],
     "title": "La bohème",
     "place": "Teatro La Fabbrica, Villadossola",
-    "program": "boheme"
+    "choirProgram": "boheme"
   },
   {
     "type": "liturgy",
@@ -83,7 +83,7 @@
       "convivio"
     ],
     "title": "Venerdì Santo · Passione secondo Giovanni",
-    "program": "passioni"
+    "choirProgram": "passioni"
   },
   {
     "private": true,
@@ -94,7 +94,7 @@
     ],
     "title": "Requiem di Mozart (probabile)",
     "place": "Domodossola",
-    "program": "requiem"
+    "choirProgram": "requiem"
   },
   {
     "type": "liturgy",
@@ -105,7 +105,7 @@
       "convivio"
     ],
     "title": "Domenica delle Palme · Passione secondo Marco",
-    "program": "passioni"
+    "choirProgram": "passioni"
   },
   {
     "private": true,
@@ -116,7 +116,7 @@
     "title": "Concerto di Natale",
     "place": "Torino (luogo da definire)",
     "note": "Partenza in pullman da Domodossola verso le 16",
-    "program": "natale-2026",
+    "choirProgram": "natale-2026",
     "time": "21:00"
   },
   {
@@ -127,7 +127,7 @@
     ],
     "title": "Sulla Via Francigena — Concerto sinfonico",
     "place": "Teatro La Fabbrica — Villadossola (VB)",
-    "program": "natale-2026",
+    "choirProgram": "natale-2026",
     "guests": [
       "Polimnia Arts Company"
     ],
