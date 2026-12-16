@@ -1,0 +1,15 @@
+{
+  "name": "Area coristi · Cappella Musicale del S. Monte Calvario",
+  "short_name": "Coristi",
+  "lang": "it",
+  "start_url": "/coristi",
+  "scope": "/coristi",
+  "display": "standalone",
+  "background_color": "#f7f2e9",
+  "theme_color": "#6b1f2a",
+  "icons": [
+    { "src": "/assets/icons/coristi-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/icons/coristi-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/assets/icons/coristi-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
