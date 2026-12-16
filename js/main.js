@@ -20,6 +20,22 @@
     });
   }
 
+  // Home: underline "Contatti" instead of "Home" while the contacts section is on screen.
+  var sec = document.getElementById("contatti");
+  var cLink = document.querySelector('.nav__links a[href="#contatti"]');
+  var hLink = document.querySelector('.nav__links a[aria-current="page"]');
+  if (sec && cLink && hLink) {
+    var spy = function () {
+      var on = sec.getBoundingClientRect().top < window.innerHeight * 0.5 ||
+        window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      if (on) { cLink.setAttribute("aria-current", "location"); hLink.removeAttribute("aria-current"); }
+      else { hLink.setAttribute("aria-current", "page"); cLink.removeAttribute("aria-current"); }
+    };
+    window.addEventListener("scroll", spy, { passive: true });
+    window.addEventListener("hashchange", spy);
+    spy();
+  }
+
   // --- Anno corrente nel footer ---
   var y = document.getElementById("year");
   if (y) y.textContent = String(new Date().getFullYear());
