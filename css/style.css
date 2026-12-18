@@ -212,6 +212,7 @@ h3 { font-size: 1.4rem; }
   background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--radius);
   padding: var(--sp-3) var(--sp-4); transition: border-color .2s, box-shadow .2s;
 }
+.event[hidden] { display: none; } /* archive cards waiting for "Mostra di più" */
 .event:hover { border-color: var(--c-gold-soft); box-shadow: var(--shadow-sm); }
 .event__date { text-align: center; border-right: 1px solid var(--c-gold-soft); padding-right: var(--sp-3); display: flex; flex-direction: column; justify-content: center; }
 .event__day { font-family: var(--font-display); font-size: 2.4rem; font-weight: 600; color: var(--c-wine); line-height: 1; }
