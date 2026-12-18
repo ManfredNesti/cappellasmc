@@ -36,7 +36,7 @@
     if (!allDay) {
       var hm = e.time.split(":"), hh = +hm[0], mm = +hm[1];
       start = romeToUtc(y, m, d, hh, mm);                // 24:00 rolls over to the next day
-      end = new Date(start.getTime() + 90 * 60e3);       // assume 1h30
+      end = new Date(start.getTime() + 60 * 60e3);       // assume 1h
     } else {
       start = new Date(Date.UTC(y, m, d)); end = new Date(Date.UTC(y, m, d + 1));
     }

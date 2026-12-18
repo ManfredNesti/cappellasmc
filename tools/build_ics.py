@@ -42,7 +42,7 @@ def ics(e):
         hh, mm = map(int, t.split(":"))
         local = dt.datetime(y, m, d) + dt.timedelta(hours=hh, minutes=mm)  # 24:00 rolls over
         start = local.replace(tzinfo=ROME)
-        when = [f"DTSTART:{stamp(start)}", f"DTEND:{stamp(start + dt.timedelta(minutes=90))}"]
+        when = [f"DTSTART:{stamp(start)}", f"DTEND:{stamp(start + dt.timedelta(minutes=60))}"]
     else:
         day = dt.date(y, m, d)
         when = [f"DTSTART;VALUE=DATE:{day:%Y%m%d}", f"DTEND;VALUE=DATE:{day + dt.timedelta(days=1):%Y%m%d}"]
