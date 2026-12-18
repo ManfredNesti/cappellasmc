@@ -161,6 +161,17 @@
   {
     "type": "rehearsal",
     "private": true,
+    "date": "2026-12-24",
+    "time": "20:30",
+    "formations": [
+      "corale"
+    ],
+    "title": "Prova prima della messa della Vigilia",
+    "place": "Chiesa Parrocchiale di Crosiggia — Calice di Domodossola (VB)"
+  },
+  {
+    "type": "rehearsal",
+    "private": true,
     "date": "2026-12-18",
     "time": "21:00",
     "formations": [
