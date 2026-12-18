@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-28-2100-SullaViaFrancigenaConcer@cappellasmc.it
+DTSTAMP:20261228T000000Z
+DTSTART:20261228T200000Z
+DTEND:20261228T213000Z
+SUMMARY:Sulla Via Francigena — Concerto sinfonico
+LOCATION:Teatro La Fabbrica — Villadossola (VB)
+DESCRIPTION:Musiche di G. Rossini\, P. Mascagni\, O. Respighi\, G. Verdi e A. Boito\nCorale di Calice\, Polimnia Arts Company\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/concerti
+END:VEVENT
+END:VCALENDAR

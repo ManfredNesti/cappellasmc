@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-04-18-2130-LeSetteParoledelSignorei@cappellasmc.it
+DTSTAMP:20250418T000000Z
+DTSTART:20250418T193000Z
+DTEND:20250418T210000Z
+SUMMARY:Le Sette Parole del Signore in Croce
+LOCATION:Santuario del SS. Crocifisso — S. Monte Calvario di Domodossola
+DESCRIPTION:Musiche di A. Alberti Giani\, A. Vivaldi\, J.A. Hasse\, al termine della solenne Via Crucis\nCorale di Calice\, Il Convivio Rinascimentale\, Camerata Strumentale di S. Quirico\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/concerti
+END:VEVENT
+END:VCALENDAR

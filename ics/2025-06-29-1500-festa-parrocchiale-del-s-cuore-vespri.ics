@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-06-29-1500-FestaParrocchialedelSCuo@cappellasmc.it
+DTSTAMP:20250629T000000Z
+DTSTART:20250629T130000Z
+DTEND:20250629T143000Z
+SUMMARY:Festa Parrocchiale del S. Cuore — Vespri
+LOCATION:Chiesa Parrocchiale del S. Cuore di Gesù — Crosiggia\, Calice di Domodossola (VB)
+DESCRIPTION:Il Convivio Rinascimentale\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/liturgia
+END:VEVENT
+END:VCALENDAR

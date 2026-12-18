@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-11-22-2100-Vespersolemnesdeconfesso@cappellasmc.it
+DTSTAMP:20251122T000000Z
+DTSTART:20251122T200000Z
+DTEND:20251122T213000Z
+SUMMARY:Vesperæ solemnes de confessore K 339 — W.A. Mozart
+LOCATION:Chiesa di S. Giorgio — Beura (VB)
+DESCRIPTION:Corale di Calice\, Schola Gregoriana del Sacro Monte Calvario\, Camerata Strumentale di S. Quirico\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/concerti
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-12-28-2100-ConcertodiNatale@cappellasmc.it
+DTSTAMP:20251228T000000Z
+DTSTART:20251228T200000Z
+DTEND:20251228T213000Z
+SUMMARY:Concerto di Natale
+LOCATION:Teatro La Fabbrica — Villadossola (VB)
+DESCRIPTION:Arie dal Tannhäuser e Parsifal (R. Wagner)\, Te Deum e arie dal Nabucco e Traviata (G. Verdi)\nCorale di Calice\, Polimnia Arts Company\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/concerti
+END:VEVENT
+END:VCALENDAR

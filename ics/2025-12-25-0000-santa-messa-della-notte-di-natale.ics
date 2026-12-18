@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-12-25-0000-SantaMessadellaNottediNa@cappellasmc.it
+DTSTAMP:20251225T000000Z
+DTSTART:20251224T230000Z
+DTEND:20251225T003000Z
+SUMMARY:Santa Messa della Notte di Natale
+LOCATION:Santuario del SS. Crocifisso — Sacro Monte Calvario di Domodossola (VB)
+DESCRIPTION:Corale di Calice\, Camerata Strumentale di S. Quirico\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/liturgia
+END:VEVENT
+END:VCALENDAR

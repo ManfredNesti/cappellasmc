@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-06-18-2100-VivaldiperlaCollegiata@cappellasmc.it
+DTSTAMP:20260618T000000Z
+DTSTART:20260618T190000Z
+DTEND:20260618T203000Z
+SUMMARY:Vivaldi per la Collegiata
+LOCATION:Insigne Chiesa Collegiata dei SS. Gervasio e Protasio — Domodossola
+DESCRIPTION:Musiche di A. Vivaldi e C. A. Franck\nCorale di Calice\, Camerata Strumentale di S. Quirico\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/concerti
+END:VEVENT
+END:VCALENDAR

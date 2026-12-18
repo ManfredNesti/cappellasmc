@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-09-07-1000-FestadellaMadonnadelleGr@cappellasmc.it
+DTSTAMP:20250907T000000Z
+DTSTART:20250907T080000Z
+DTEND:20250907T093000Z
+SUMMARY:Festa della Madonna delle Grazie
+LOCATION:Oratorio della Madonna delle Grazie — Sacro Monte Calvario di Domodossola (VB)
+DESCRIPTION:Schola Gregoriana del Sacro Monte Calvario\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/liturgia
+END:VEVENT
+END:VCALENDAR

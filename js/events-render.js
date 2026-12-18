@@ -26,7 +26,6 @@
   function stamp(dt) { return dt.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, ""); }
   function ymd(dt) { return dt.getUTCFullYear() + pad2(dt.getUTCMonth() + 1) + pad2(dt.getUTCDate()); }
   function plain(s) { var el = document.createElement("div"); el.innerHTML = s || ""; return (el.textContent || "").trim(); }
-  function icsEsc(s) { return String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
 
   function calendarLinks(e) {
     var p = e.date.split("-"), y = +p[0], m = +p[1] - 1, d = +p[2];
@@ -45,20 +44,13 @@
     var google = "https://calendar.google.com/calendar/render?action=TEMPLATE" +
       "&text=" + encodeURIComponent(title) + "&dates=" + gDates +
       "&details=" + encodeURIComponent(details) + "&location=" + encodeURIComponent(place) + "&ctz=Europe/Rome";
-    var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//cappellasmc.it//Eventi//IT", "CALSCALE:GREGORIAN", "BEGIN:VEVENT",
-      "UID:" + e.date + "-" + (e.time || "").replace(":", "") + "-" + title.replace(/[^A-Za-z0-9]+/g, "").slice(0, 24) + "@cappellasmc.it",
-      "DTSTAMP:" + stamp(new Date()),
-      allDay ? "DTSTART;VALUE=DATE:" + ymd(start) : "DTSTART:" + stamp(start),
-      allDay ? "DTEND;VALUE=DATE:" + ymd(end) : "DTEND:" + stamp(end),
-      "SUMMARY:" + icsEsc(title), "LOCATION:" + icsEsc(place), "DESCRIPTION:" + icsEsc(details),
-      "URL:https://cappellasmc.it/" + (e.type === "liturgy" ? "liturgia" : "concerti"),
-      "END:VEVENT", "END:VCALENDAR"].join("\r\n");
-    var file = "data:text/calendar;charset=utf-8," + encodeURIComponent(ics);
-    var fname = e.date + "-" + title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) + ".ics";
+    // Real file in ics/ (written by tools/build_ics.py): iPhone ignores data: links.
+    var slug = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40).replace(/-$/, "");
+    var file = "/ics/" + e.date + "-" + (e.time || "").replace(":", "") + "-" + slug + ".ics";
     var icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>';
     return '<details class="event__cal"><summary class="event__doc">' + icon + '<span>Aggiungi al calendario</span></summary>' +
       '<div class="event__cal-menu">' +
-      '<a class="js-cal-ics" href="' + file + '" download="' + fname + '">iPhone / Apple · Outlook</a>' +
+      '<a class="js-cal-ics" href="' + file + '">iPhone / Apple · Outlook</a>' +
       '<a class="js-cal-google" href="' + google + '" target="_blank" rel="noopener">Google Calendar</a>' +
       '</div></details>';
   }

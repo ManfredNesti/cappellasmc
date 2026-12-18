@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-09-21-1100-FestadiMariaSantissimaMa@cappellasmc.it
+DTSTAMP:20250921T000000Z
+DTSTART:20250921T090000Z
+DTEND:20250921T103000Z
+SUMMARY:Festa di Maria Santissima Madre di Dio
+LOCATION:Chiesetta di Gabi Valle — Borgata Gabi Valle\, Calice di Domodossola (VB)
+DESCRIPTION:Corale di Calice\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/liturgia
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-07-2100-GloriadiVivaldi@cappellasmc.it
+DTSTAMP:20261207T000000Z
+DTSTART:20261207T200000Z
+DTEND:20261207T213000Z
+SUMMARY:Gloria di Vivaldi
+LOCATION:Cappella del Collegio Rosmini — Domodossola
+DESCRIPTION:A. Vivaldi\, Gloria\nCorale di Calice\, Orchestra e Coro del Liceo Gobetti di Omegna\, Ensemble Pecelli\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/concerti
+END:VEVENT
+END:VCALENDAR

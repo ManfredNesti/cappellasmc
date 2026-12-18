@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-07-26-2100-VivaldialumedicandelaLeQ@cappellasmc.it
+DTSTAMP:20260726T000000Z
+DTSTART:20260726T190000Z
+DTEND:20260726T203000Z
+SUMMARY:Vivaldi a lume di candela — Le Quattro Stagioni
+LOCATION:Cortile dei Sodales — Sacro Monte Calvario di Domodossola (VB)
+DESCRIPTION:Le Quattro Stagioni di A. Vivaldi\, in Sala Bozzetti in caso di pioggia\nEnsemble Pecelli\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/concerti
+END:VEVENT
+END:VCALENDAR

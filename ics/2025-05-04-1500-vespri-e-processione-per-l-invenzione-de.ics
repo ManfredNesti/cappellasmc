@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-05-04-1500-VesprieprocessioneperlIn@cappellasmc.it
+DTSTAMP:20250504T000000Z
+DTSTART:20250504T130000Z
+DTEND:20250504T143000Z
+SUMMARY:Vespri e processione per l'Invenzione della S. Croce
+LOCATION:Santuario del SS. Crocifisso — Sacro Monte Calvario di Domodossola (VB)
+DESCRIPTION:Schola Gregoriana del Sacro Monte Calvario\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/liturgia
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-09-05-2100-IlsorrisodiDioperFrances@cappellasmc.it
+DTSTAMP:20260905T000000Z
+DTSTART:20260905T190000Z
+DTEND:20260905T203000Z
+SUMMARY:Il sorriso di Dio per Francesco e Chiara
+LOCATION:Santuario della Madonna delle Grazie — Sacro Monte Calvario di Domodossola (VB)
+DESCRIPTION:Ensemble Vox Artis\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/concerti
+END:VEVENT
+END:VCALENDAR

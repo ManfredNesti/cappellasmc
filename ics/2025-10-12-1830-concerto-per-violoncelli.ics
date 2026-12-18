@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-10-12-1830-Concertopervioloncelli@cappellasmc.it
+DTSTAMP:20251012T000000Z
+DTSTART:20251012T163000Z
+DTEND:20251012T180000Z
+SUMMARY:Concerto per violoncelli
+LOCATION:Refettorio Grande della Casa Religiosa dei PP. Rosminiani — S. Monte Calvario di Domodossola
+DESCRIPTION:Violoncello²\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/concerti
+END:VEVENT
+END:VCALENDAR

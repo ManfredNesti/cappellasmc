@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-06-15-1100-FestadiSantAntonio@cappellasmc.it
+DTSTAMP:20250615T000000Z
+DTSTART:20250615T090000Z
+DTEND:20250615T103000Z
+SUMMARY:Festa di Sant'Antonio
+LOCATION:Oratorio di Sant'Antonio — Borgata Anzuno\, Calice di Domodossola (VB)
+DESCRIPTION:Corale di Calice\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/liturgia
+END:VEVENT
+END:VCALENDAR

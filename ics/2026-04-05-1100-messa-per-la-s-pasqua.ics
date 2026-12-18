@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-04-05-1100-MessaperlaSPasqua@cappellasmc.it
+DTSTAMP:20260405T000000Z
+DTSTART:20260405T090000Z
+DTEND:20260405T103000Z
+SUMMARY:Messa per la S. Pasqua
+LOCATION:Chiesa Parrocchiale di Crosiggia — Calice di Domodossola (VB)
+DESCRIPTION:Corale di Calice\, Camerata Strumentale di S. Quirico\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/liturgia
+END:VEVENT
+END:VCALENDAR

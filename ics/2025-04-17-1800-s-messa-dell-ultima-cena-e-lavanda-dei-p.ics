@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-04-17-1800-SMessadellUltimaCenaeLav@cappellasmc.it
+DTSTAMP:20250417T000000Z
+DTSTART:20250417T160000Z
+DTEND:20250417T173000Z
+SUMMARY:S. Messa dell'Ultima Cena e Lavanda dei Piedi
+LOCATION:Santuario del SS. Crocifisso — Sacro Monte Calvario di Domodossola (VB)
+DESCRIPTION:Schola Gregoriana del Sacro Monte Calvario\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/liturgia
+END:VEVENT
+END:VCALENDAR

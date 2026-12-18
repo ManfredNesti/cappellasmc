@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-05-04-2100-Jeuxdenfantsmusichefranc@cappellasmc.it
+DTSTAMP:20250504T000000Z
+DTSTART:20250504T190000Z
+DTEND:20250504T203000Z
+SUMMARY:Jeux d'enfants — musiche francesi tra Otto e Novecento
+LOCATION:Sala Bozzetti — S. Monte Calvario di Domodossola
+DESCRIPTION:Duo Bonardi & Zullo\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/concerti
+END:VEVENT
+END:VCALENDAR

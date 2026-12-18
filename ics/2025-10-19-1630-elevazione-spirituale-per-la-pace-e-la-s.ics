@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-10-19-1630-Elevazionespiritualeperl@cappellasmc.it
+DTSTAMP:20251019T000000Z
+DTSTART:20251019T143000Z
+DTEND:20251019T160000Z
+SUMMARY:Elevazione spirituale per la Pace e la Speranza — Requiem K 626\, Mozart
+LOCATION:Chiesa di S. Pietro Martire — Vigevano (PV)
+DESCRIPTION:Polimnia Arts Company\, Orchestra Città di Vigevano\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/concerti
+END:VEVENT
+END:VCALENDAR

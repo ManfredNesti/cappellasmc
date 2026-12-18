@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-05-24-1830-Concertolirico@cappellasmc.it
+DTSTAMP:20260524T000000Z
+DTSTART:20260524T163000Z
+DTEND:20260524T180000Z
+SUMMARY:Concerto lirico
+LOCATION:Sala Bozzetti — Sacro Monte Calvario di Domodossola
+DESCRIPTION:Italian Opera Trio\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/concerti
+END:VEVENT
+END:VCALENDAR

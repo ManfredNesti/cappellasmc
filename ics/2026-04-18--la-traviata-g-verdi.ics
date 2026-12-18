@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-04-18--LaTraviataGVerdi@cappellasmc.it
+DTSTAMP:20260418T000000Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+SUMMARY:La Traviata — G. Verdi
+LOCATION:Teatro La Fabbrica — Villadossola (VB)
+DESCRIPTION:Opera in collaborazione con Polimnia Arts Chorus & Orchestra\, con la Cappella Musicale del Sacro Monte Calvario\nCorale di Calice\, Polimnia Arts Company\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/concerti
+END:VEVENT
+END:VCALENDAR

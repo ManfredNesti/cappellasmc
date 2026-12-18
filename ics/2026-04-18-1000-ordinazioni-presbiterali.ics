@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-04-18-1000-Ordinazionipresbiterali@cappellasmc.it
+DTSTAMP:20260418T000000Z
+DTSTART:20260418T080000Z
+DTEND:20260418T093000Z
+SUMMARY:Ordinazioni presbiterali
+LOCATION:Cattedrale di Novara
+DESCRIPTION:Schola Gregoriana del Sacro Monte Calvario\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/liturgia
+END:VEVENT
+END:VCALENDAR

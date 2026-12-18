@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-08-1130-SantaMessapergliexalliev@cappellasmc.it
+DTSTAMP:20261208T000000Z
+DTSTART:20261208T103000Z
+DTEND:20261208T120000Z
+SUMMARY:Santa Messa per gli ex-allievi
+LOCATION:Collegio Rosmini «maschile» — Cappella della Madonna Immacolata\, Domodossola (VB)
+DESCRIPTION:Il Convivio Rinascimentale\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/liturgia
+END:VEVENT
+END:VCALENDAR

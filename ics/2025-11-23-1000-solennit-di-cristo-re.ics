@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-11-23-1000-SolennitdiCristoRe@cappellasmc.it
+DTSTAMP:20251123T000000Z
+DTSTART:20251123T090000Z
+DTEND:20251123T103000Z
+SUMMARY:Solennità di Cristo Re
+LOCATION:Oratorio della Madonna Addolorata — Sacro Monte Calvario di Domodossola (VB)
+DESCRIPTION:Schola Gregoriana del Sacro Monte Calvario\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/liturgia
+END:VEVENT
+END:VCALENDAR

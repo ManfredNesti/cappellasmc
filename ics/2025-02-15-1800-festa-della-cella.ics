@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-02-15-1800-FestadellaCella@cappellasmc.it
+DTSTAMP:20250215T000000Z
+DTSTART:20250215T170000Z
+DTEND:20250215T183000Z
+SUMMARY:Festa della Cella
+LOCATION:Insigne Chiesa Collegiata dei SS. Gervasio e Protasio — Domodossola (VB)
+DESCRIPTION:Corale di Calice\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/liturgia
+END:VEVENT
+END:VCALENDAR

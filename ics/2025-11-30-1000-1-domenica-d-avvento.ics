@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-11-30-1000-1DomenicadAvvento@cappellasmc.it
+DTSTAMP:20251130T000000Z
+DTSTART:20251130T090000Z
+DTEND:20251130T103000Z
+SUMMARY:1ª Domenica d'Avvento
+LOCATION:Santuario del SS. Crocifisso — Sacro Monte Calvario di Domodossola (VB)
+DESCRIPTION:Schola Gregoriana del Sacro Monte Calvario\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/liturgia
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-07-06-1500-FestaParrocchialediSQuir@cappellasmc.it
+DTSTAMP:20250706T000000Z
+DTSTART:20250706T130000Z
+DTEND:20250706T143000Z
+SUMMARY:Festa Parrocchiale di S. Quirico — Vespri
+LOCATION:Chiesa dei SS. Quirico e Giulitta — Borgata S. Quirico\, Calice di Domodossola (VB)
+DESCRIPTION:Corale di Calice\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/liturgia
+END:VEVENT
+END:VCALENDAR

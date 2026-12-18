@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-08-03-1100-FestadiSanDefendente@cappellasmc.it
+DTSTAMP:20250803T000000Z
+DTSTART:20250803T090000Z
+DTEND:20250803T103000Z
+SUMMARY:Festa di San Defendente
+LOCATION:Oratorio di San Defendente — Borgata Cruppi\, Calice di Domodossola (VB)
+DESCRIPTION:Corale di Calice\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/liturgia
+END:VEVENT
+END:VCALENDAR

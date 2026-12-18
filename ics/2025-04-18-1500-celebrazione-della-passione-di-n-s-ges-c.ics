@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-04-18-1500-CelebrazionedellaPassion@cappellasmc.it
+DTSTAMP:20250418T000000Z
+DTSTART:20250418T130000Z
+DTEND:20250418T143000Z
+SUMMARY:Celebrazione della Passione di N.S. Gesù Cristo
+LOCATION:Santuario del SS. Crocifisso — Sacro Monte Calvario di Domodossola (VB)
+DESCRIPTION:Con il canto del «Passio» secondo Giovanni\nSchola Gregoriana del Sacro Monte Calvario\, Il Convivio Rinascimentale\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/liturgia
+END:VEVENT
+END:VCALENDAR

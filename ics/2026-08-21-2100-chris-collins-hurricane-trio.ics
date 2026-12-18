@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-08-21-2100-ChrisCollinsHurricaneTri@cappellasmc.it
+DTSTAMP:20260821T000000Z
+DTSTART:20260821T190000Z
+DTEND:20260821T203000Z
+SUMMARY:Chris Collins — Hurricane Trio
+LOCATION:Sala Bozzetti — Sacro Monte Calvario di Domodossola (VB)
+DESCRIPTION:Hurricane Trio\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/concerti
+END:VEVENT
+END:VCALENDAR

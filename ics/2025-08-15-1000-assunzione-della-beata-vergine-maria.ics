@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-08-15-1000-AssunzionedellaBeataVerg@cappellasmc.it
+DTSTAMP:20250815T000000Z
+DTSTART:20250815T080000Z
+DTEND:20250815T093000Z
+SUMMARY:Assunzione della Beata Vergine Maria
+LOCATION:Cappella della Grotta di Lourdes — Sacro Monte Calvario di Domodossola (VB)
+DESCRIPTION:Schola Gregoriana del Sacro Monte Calvario\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/liturgia
+END:VEVENT
+END:VCALENDAR

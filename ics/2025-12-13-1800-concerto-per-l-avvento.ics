@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-12-13-1800-ConcertoperlAvvento@cappellasmc.it
+DTSTAMP:20251213T000000Z
+DTSTART:20251213T170000Z
+DTEND:20251213T183000Z
+SUMMARY:Concerto per l'Avvento
+LOCATION:Santuario della Madonna della Neve — Domodossola
+DESCRIPTION:Musiche di Z. Kodály\, G. P. da Palestrina\, T. L. de Victoria\, L. Marenzio\, H. L. Hassler\, A. Vivaldi\, L. van Beethoven\, T. Hewitt-Jones\, H. Darke\, E. Elgar\, B. Burrows\nIl Convivio Rinascimentale\, Camerata Strumentale di S. Quirico\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/concerti
+END:VEVENT
+END:VCALENDAR

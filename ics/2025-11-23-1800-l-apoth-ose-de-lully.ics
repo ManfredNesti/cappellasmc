@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-11-23-1800-LApothosedeLully@cappellasmc.it
+DTSTAMP:20251123T000000Z
+DTSTART:20251123T170000Z
+DTEND:20251123T183000Z
+SUMMARY:L'Apothéose de Lully
+LOCATION:Oratorio domestico dell'Addolorata al S. Monte Calvario di Domodossola
+DESCRIPTION:Cappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/concerti
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cappellasmc.it//Eventi//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2025-07-06-2100-ConcertodiSQuiricoperi50@cappellasmc.it
+DTSTAMP:20250706T000000Z
+DTSTART:20250706T190000Z
+DTEND:20250706T203000Z
+SUMMARY:Concerto di S. Quirico — per i 50 anni della Corale di Calice
+LOCATION:Chiesa di S. Quirico e Giulitta — Calice di Domodossola (VB)
+DESCRIPTION:Corale di Calice\, Camerata Strumentale di S. Quirico\nCappella Musicale del Sacro Monte Calvario — https://cappellasmc.it
+URL:https://cappellasmc.it/concerti
+END:VEVENT
+END:VCALENDAR
